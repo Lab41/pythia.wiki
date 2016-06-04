@@ -20,14 +20,22 @@
 
 - [Learning Deep Architectures for AI)[http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf] (Book)
 
+- [Tips for training CNNs](http://lamda.nju.edu.cn/weixs/project/CNNTricks/CNNTricks.html)
+
 - Udacity [deep learning course](https://www.udacity.com/course/deep-learning--ud730)
 
 
 
 ## Natural Language Processing
 
+- [This blog post](http://www.vikparuchuri.com/blog/natural-language-processing-tutorial/) has a super barebones but comprehensive overview
+
 - The [scikit-learn feature extraction](http://scikit-learn.org/stable/modules/feature_extraction.html) page is a surprisingly rich resource on commonly used NLP techniques.
 
+- [NLP in the Kitchen](http://datadesk.latimes.com/posts/2013/12/natural-language-processing-in-the-kitchen/), an LATimes (!) blog post
+
 - Stanford NLP Coursera [videos](https://www.youtube.com/watch?v=nfoudtpBV68&list=PLiNErZ5Bus8qNxNsFZFkh-9_CzZRW9iH9)
+
+- [UMichigan NLP Coursera](https://www.coursera.org/course/nlpintro)
 
 - Natural Language Processing with Python (book; [free](http://www.nltk.org/book/) or from [Safari Books](https://www.safaribooksonline.com/library/view/natural-language-processing/9780596803346/))
