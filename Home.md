@@ -18,7 +18,7 @@
 
 - [Practical Recommendations for Gradient-Based Training of Deep Archtiectures](http://arxiv.org/abs/1206.5533)
 
-- [Learning Deep Architectures for AI)[http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf] (Book)
+- [Learning Deep Architectures for AI](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf) (Book)
 
 - [Tips for training CNNs](http://lamda.nju.edu.cn/weixs/project/CNNTricks/CNNTricks.html)
 
