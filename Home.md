@@ -1,6 +1,6 @@
 # Learning Resources
 
-(Much of this content borrowed from the [sunny-side-up wiki](https://github.com/Lab41/sunny-side-up/wiki)
+(Much of this content borrowed from the [sunny-side-up wiki](https://github.com/Lab41/sunny-side-up/wiki))
 
 ## Deep learning
 
@@ -16,11 +16,18 @@
 
 - [The Unreasonable Effectiveness of Recurrent Neural Networks] (http://karpathy.github.io/2015/05/21/rnn-effectiveness/): An instant classic--train your own recurrent neural networks in Python, from the ground up.
 
+- [Practical Recommendations for Gradient-Based Training of Deep Archtiectures](http://arxiv.org/abs/1206.5533)
+
 - [Learning Deep Architectures for AI)[http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf] (Book)
 
-- [Udacity deep learning course](https://www.udacity.com/course/deep-learning--ud730)
+- Udacity [deep learning course](https://www.udacity.com/course/deep-learning--ud730)
 
 
 
 ## Natural Language Processing
 
+- The [scikit-learn feature extraction](http://scikit-learn.org/stable/modules/feature_extraction.html) page is a surprisingly rich resource on commonly used NLP techniques.
+
+- Stanford NLP Coursera [videos](https://www.youtube.com/watch?v=nfoudtpBV68&list=PLiNErZ5Bus8qNxNsFZFkh-9_CzZRW9iH9)
+
+- Natural Language Processing with Python (book; [free](http://www.nltk.org/book/) or from [Safari Books](https://www.safaribooksonline.com/library/view/natural-language-processing/9780596803346/))
