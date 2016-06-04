@@ -28,6 +28,8 @@
 
 ## Natural Language Processing
 
+- For starters: [NLP with Roger Ebert](http://idibon.com/natural-language-processing-tutorial-with-ebert/)
+
 - [This blog post](http://www.vikparuchuri.com/blog/natural-language-processing-tutorial/) has a super barebones but comprehensive overview
 
 - The [scikit-learn feature extraction](http://scikit-learn.org/stable/modules/feature_extraction.html) page is a surprisingly rich resource on commonly used NLP techniques.
