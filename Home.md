@@ -6,7 +6,7 @@
 
 - [Learning about deep learning](https://www.lab41.org/learning-about-deep-learning/)
 
-- [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/), August 2015, Christopher Olah: Long Short Term Memory networks – usually just called “LSTMs” – are a special kind of RNN, capable of learning long-term dependencies. 
+- [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/), August 2015, Christopher Olah: "Long Short Term Memory networks – usually just called 'LSTMs' – are a special kind of RNN, capable of learning long-term dependencies."
 
 - [A Few Useful Things to Know about Machine Learning](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf), 2012, Pedro Domingos, University of Washington Computer Science
 
