@@ -82,6 +82,7 @@ Hyperparameters (not all apply to all methods):
 * Pooling/inference method: sum over hidden vectors, average hidden vectors, take last output/hidden state > regression.
 
 ### Dynamic memory networks
+* Encoding mechanism: word2vec->GRU (original), one-hot word->CNN, one-hot word->bidir LSTM
 * With/without Q module (unnecessary parameter reduplication)?
 * With multi-task-training (how many upvotes did this post get etc).
 * Can take any input vectorization technique, presumably. Uses word2vec (?).
