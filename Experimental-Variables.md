@@ -14,6 +14,9 @@ we have mapped out so far. We need to zero in on the most essential paths (from 
 ### Skip-thoughts
 * Aggregation method: first sentence*; first and last (concatenated); avg all
 
+### Latent Dirichlet Allocation
+* K (number of 'topics'): 40, 100, 300, ...
+
 ### One-hot (word)
 Represent document as matrix of one-hot vectors, one per word
 * Vocabulary size: 5000, 10000*
