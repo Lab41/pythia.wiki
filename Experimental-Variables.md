@@ -1,5 +1,8 @@
 # Experiments to try
 
+Following is a list of possible hyperparameter settings and other "things to try" in the space of possibility
+we have mapped out so far. We need to zero in on the most essential paths (from raw text to document-level and observation-level features on through to classification and evaluation). We have to make sure those paths work and can be accessed through a user interface, and test them on our data.
+
 ## Features (document vectors)
 
 ### Bag of words
@@ -14,6 +17,7 @@
 ### One-hot (word)
 Represent document as matrix of one-hot vectors, one per word
 * Vocabulary size: 5000, 10000*
+* Document size (if it needs to be fixed): 100 words, 500 words?
 
 ### Pretrained word embedding lookup
 Represent document based on word2vec/GloVe vectors from pretrained models.
